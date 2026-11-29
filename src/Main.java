@@ -30,7 +30,7 @@ public class Main {
         String classroomTitle = "Изменение расписания";
         String targetClassroom = "304";
         Notification classroomNotification = new ClassroomChangeNotification(classroomTitle, targetClassroom);
-        List<NotificationChannel> firstWaveChannels = List.of(emailChannel, smsChannel, pushChannel);
+        List<NotificationChannel> firstWaveChannels = List.of(emailChannel, smsChannel);
         notificationService.broadcast(users, classroomNotification, firstWaveChannels);
 
         System.out.println();
